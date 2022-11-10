@@ -1,8 +1,8 @@
 ---
-layout: page  # default: about
+layout: about
 title: about
 permalink: /
-subtitle: PhD candidate at Université Paris Cité, <a href="https://map5.mi.parisdescartes.fr/">MAP5<a> laboratory.
+subtitle: PhD candidate at Université Paris Cité, <a href="https://map5.mi.parisdescartes.fr/">MAP5 laboratory<a>.
 
 profile:
   align: right
