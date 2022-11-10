@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
+subtitle: PhD candidate at Université Paris Cité, <a href="https://map5.mi.parisdescartes.fr/">MAP5<a> laboratory.
 
 profile:
   align: right
