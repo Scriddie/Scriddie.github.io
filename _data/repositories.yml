@@ -2,5 +2,7 @@ github_users:
   - Scriddie
 
 github_repos:
+  - CausalDisco/CausalDisco
   - Scriddie/Varsortability
+  - Scriddie/lin_reg_sql
   - Scriddie/VarsortabilityExperimentSuite
