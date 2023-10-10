@@ -135,6 +135,7 @@
             <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>z
           {%- endif %} -->
           {%- if entry.arxiv %}
+            {{ entry.archivePrefix or 'archivePrefix is empty' }}
             {%- if entry.archivePrefix %}
               <a href="http://{{ entry.archivePrefix }}{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
             {%- else -%}
