@@ -1,19 +1,35 @@
 ---
 ---
 
+@article{guazzini2023spillr,
+    title={spillR: Spillover Compensation in Mass Cytometry Data},
+    author={Guazzini, Marco and Reisach, Alexander G. and Weichwald, Sebastian and Seiler, Christof},
+    journal={bioRxiv},
+    pages={2023--10},
+    year={2023},
+    publisher={Cold Spring Harbor Laboratory},
+    abbr={spillR},
+    selected={true},
+    bibtex_show={true},
+    arxiv_prefix={bioRxiv},
+    arxiv={2023.10.04.560870},
+    pdf={spillR.pdf},
+    abstract={Channel interference in mass cytometry can cause spillover and may result in miscounting of protein markers. @catalyst introduce an experimental and computational procedure to estimate and compensate for spillover implemented in their R package `CATALYST`. They assume spillover can be described by a spillover matrix that encodes the ratio between unstained and stained channels. They estimate the spillover matrix from experiments with beads. We propose to skip the matrix estimation step and work directly with the full bead distributions. We develop a nonparametric finite mixture model, and use the mixture components to estimate the probability of spillover. Spillover correction is often a pre-processing step followed by downstream analyses, choosing a flexible model reduces the chance of introducing biases that can propagaate downstream. We implement our method in an R package `spillR` using expectation-maximization to fit the mixture model. We test our method on synthetic and real data from `CATALYST`. We find that our method compensates low counts accurately, does not introduce negative counts, avoids overcompensating high counts, and preserves correlations between markers that may be biologically meaningful.}
+}
+
 @misc{reisach2023simple,
-      title={Simple Sorting Criteria Help Find the Causal Order in Additive Noise Models}, 
-      author={Alexander G. Reisach and Myriam Tami and Christof Seiler and Antoine Chambaz and Sebastian Weichwald},
-      year={2023},
-      eprint={2303.18211},
-      archivePrefix={arXiv},
-      primaryClass={stat.ML},
-      abbr={SSC-ANM},
-      selected={true},
-      bibtex_show={true},
-      arxiv={2303.18211},
-      pdf={SSC-ANM.pdf},
-      abstract={Additive Noise Models (ANM) encode a popular functional assumption that enables learning causal structure from observational data. Due to a lack of real-world data meeting the assumptions, synthetic ANM data are often used to evaluate causal discovery algorithms. Reisach et al. (2021) show that, for common simulation parameters, a variable ordering by increasing variance is closely aligned with a causal order and introduce var-sortability to quantify the alignment. Here, we show that not only variance, but also the fraction of a variable's variance explained by all others, as captured by the coefficient of determination $R^2$, tends to increase along the causal order. Simple baseline algorithms can use $R^2$-sortability to match the performance of established methods. Since $R^2$-sortability is invariant under data rescaling, these algorithms perform equally well on standardized or rescaled data, addressing a key limitation of algorithms exploiting var-sortability. We characterize and empirically assess $R^2$-sortability for different simulation parameters. We show that all simulation parameters can affect $R^2$-sortability and must be chosen deliberately to control the difficulty of the causal discovery task and the real-world plausibility of the simulated data. We provide an implementation of the sortability measures and sortability-based algorithms in our library CausalDisco (https://github.com/CausalDisco/CausalDisco).}
+    title={Simple Sorting Criteria Help Find the Causal Order in Additive Noise Models}, 
+    author={Alexander G. Reisach and Myriam Tami and Christof Seiler and Antoine Chambaz and Sebastian Weichwald},
+    year={2023},
+    eprint={2303.18211},
+    archivePrefix={arXiv},
+    primaryClass={stat.ML},
+    abbr={SSC-ANM},
+    selected={true},
+    bibtex_show={true},
+    arxiv={2303.18211},
+    pdf={SSC-ANM.pdf},
+    abstract={Additive Noise Models (ANM) encode a popular functional assumption that enables learning causal structure from observational data. Due to a lack of real-world data meeting the assumptions, synthetic ANM data are often used to evaluate causal discovery algorithms. Reisach et al. (2021) show that, for common simulation parameters, a variable ordering by increasing variance is closely aligned with a causal order and introduce var-sortability to quantify the alignment. Here, we show that not only variance, but also the fraction of a variable's variance explained by all others, as captured by the coefficient of determination $R^2$, tends to increase along the causal order. Simple baseline algorithms can use $R^2$-sortability to match the performance of established methods. Since $R^2$-sortability is invariant under data rescaling, these algorithms perform equally well on standardized or rescaled data, addressing a key limitation of algorithms exploiting var-sortability. We characterize and empirically assess $R^2$-sortability for different simulation parameters. We show that all simulation parameters can affect $R^2$-sortability and must be chosen deliberately to control the difficulty of the causal discovery task and the real-world plausibility of the simulated data. We provide an implementation of the sortability measures and sortability-based algorithms in our library CausalDisco (https://github.com/CausalDisco/CausalDisco).}
 }
 
 @article{reisach2021beware,
