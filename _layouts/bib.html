@@ -132,8 +132,6 @@
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
           {%- endif %}
           {%- if entry.arxiv %}
-            {# Debugging line to display the value of entry.archivePrefix #}
-            {{ entry | jsonify }}
             {%- if entry.archive_prefix %}
               <a href="http://{{ entry.archive_prefix }}{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
             {%- else -%}
