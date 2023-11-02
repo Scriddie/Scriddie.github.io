@@ -107,10 +107,11 @@
 
           <!-- Journal/Book title and date -->
           {% assign proceedings = "inproceedings, incollection" | split: ','%}
-          {% if entry.type == "article" -%}
+          <!-- {% if entry.type == "article" -%} -->
+          {% if entry.type == "article" or entry.type == "inproceedings"}
             {%- capture entrytype -%}<em>{{entry.journal}}</em>{%- endcapture -%}
-          {%- elsif proceedings contains entry.type -%}
-            {%- capture entrytype -%}<em>In {{entry.booktitle}}</em> {%- endcapture -%}
+          <!-- {%- elsif proceedings contains entry.type -%}
+            {%- capture entrytype -%}<em>In {{entry.booktitle}}</em> {%- endcapture -%} -->
           {%- else -%}
             {%- capture entrytype -%}{%- endcapture -%}
           {%- endif -%}
@@ -120,11 +121,6 @@
           {%- if entry.year -%}
             {%- capture entryyear -%}{{ " " }}{{entry.year}}{%- endcapture -%}
           {%- endif -%}
-          {%- if entry.url %}
-            {%- capture entryurl -%}<a href="{{entry.url}}">{{entry.url}}</a>{%- endcapture %}
-          {%- else %}
-            {%- capture entryurl -%}{%- endcapture %}
-          {%- endif %}
           {%- capture periodical -%}{{ entrytype }}{{ entrymonth }}{{ entryyear }}{%- endcapture -%}
           <div class="periodical">
             {{ periodical | strip }}
