@@ -9,7 +9,7 @@ last_name: Reisach
 email: alexander.reisach@u-paris.fr
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
 footer_text: >
-keywords: Causality, Machine Learning  # add your own keywords or leave empty
+keywords: Causality, Machine Learning, Statistical Learning Theory  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: scriddie-favicon.jpg # ⚛️  # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -252,7 +252,7 @@ scholar:
   query: "@*"
 
 # Filter out certain bibtex entry keywords used internally from the bib output
-filtered_bibtex_keywords: [abbr, abstract, arxiv, archive_prefix, bibtex_show, html, pdf, selected, supp, blog, code, poster, slides, website, preview, altmetric]
+filtered_bibtex_keywords: [abbr, abstract, arxiv, venue, archive_prefix, bibtex_show, html, pdf, selected, supp, blog, code, poster, slides, website, preview, altmetric]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
 max_author_limit: 5  # leave blank to always show all authors
