@@ -15,7 +15,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Currently, I am a PostDoc (pre-appointment) at the <a href="https://www.imo.universite-paris-saclay.fr/fr/">Laboratoire de Mathématiques d'Orsay<a>, where I am working with <a href="https://www.imo.universite-paris-saclay.fr/~gilles.blanchard/">Gilles Blanchard<a>.
+I am a PostDoc (pre-appointment) at the <a href="https://www.imo.universite-paris-saclay.fr/fr/">Laboratoire de Mathématiques d'Orsay<a>, where I am working with <a href="https://www.imo.universite-paris-saclay.fr/~gilles.blanchard/">Gilles Blanchard<a>.
 In 2025, I completed my PhD in applied mathematics at the <a href="https://map5.mi.parisdescartes.fr/">MAP5<a> laboratory of Université Paris Cité under the supervision of [Antoine Chambaz](https://helios2.mi.parisdescartes.fr/~chambaz/).
 During my PhD, I have collaborated closely with [Sebastian Weichwald](https://sweichwald.de/) at the [CoCaLa](https://www.math.ku.dk/english/research/spt/cocala/) of the University of Copenhagen.
 
