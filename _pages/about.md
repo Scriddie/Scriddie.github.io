@@ -17,7 +17,7 @@ social: true  # includes social icons at the bottom of the page
 
 I am a PostDoc (pre-appointment) at the <a href="https://www.imo.universite-paris-saclay.fr/fr/">Laboratoire de Mathématiques d'Orsay<a>, where I am working with <a href="https://www.imo.universite-paris-saclay.fr/~gilles.blanchard/">Gilles Blanchard<a>.
 In 2025, I completed my PhD in applied mathematics at the <a href="https://map5.mi.parisdescartes.fr/">MAP5<a> laboratory of Université Paris Cité under the supervision of [Antoine Chambaz](https://helios2.mi.parisdescartes.fr/~chambaz/).
-During my PhD, I have collaborated closely with [Sebastian Weichwald](https://sweichwald.de/) at the [CoCaLa](https://www.math.ku.dk/english/research/spt/cocala/) of the University of Copenhagen.
+During my PhD, I have also collaborated closely with [Sebastian Weichwald](https://sweichwald.de/) at the [CoCaLa](https://www.math.ku.dk/english/research/spt/cocala/) of the University of Copenhagen.
 
 My main research interests are causal inference and statistical learning theory. My goal is to develop algorithms with a rigorous theoretical foundation based on realistic assumptions.
 I am also interested in applications, for example in economics and systems biology. If you are interested in collaborating, please feel free to reach out to me.
