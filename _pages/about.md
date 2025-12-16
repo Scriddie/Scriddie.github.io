@@ -20,6 +20,8 @@ In 2025, I completed my PhD in applied mathematics at the <a href="https://map5.
 During my PhD, I have also collaborated closely with [Sebastian Weichwald](https://sweichwald.de/) at the [CoCaLa](https://www.math.ku.dk/english/research/spt/cocala/) of the University of Copenhagen.
 
 My main research interests are causal inference and statistical learning theory. My goal is to develop algorithms with a rigorous theoretical foundation based on realistic assumptions.
-I am also interested in applications, for example in economics and systems biology. If you are interested in collaborating, please feel free to reach out to me.
+I am also interested in applications, for example in economics and systems biology. 
+
+If you are interested in collaborating, please feel free to reach out to me.
 
 <!-- Link to your social media connections, too. This theme is set up to use [Font Awesome icons](http://fortawesome.github.io/Font-Awesome/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
