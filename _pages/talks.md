@@ -23,6 +23,10 @@ nav_order: 4
 
   *The Case for Time in Causal DAGs*
 
+- 13/02/2025 [APTIKAL Seminar](https://ama.liglab.fr/collaborations/)
+
+  *The Case for Time in Causal DAGs*
+
 - 15/11/2024 [Causal Club @UniPisa](https://causalclub.di.unipi.it/)
 
   *Sortability in Additive Noise Models*
