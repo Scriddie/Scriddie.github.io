@@ -15,7 +15,7 @@ nav_order: 4
   
   *The Case for Time in Causal DAGs*
 
-- 25/09/2025 [Séminaire Probabilités et Statistiques du LMO](https://www.imo.universite-paris-saclay.fr/en/events/7729)
+- 25/09/2025 [Séminaire Probabilités et Statistiques (LMO)](https://www.imo.universite-paris-saclay.fr/en/events/7729)
   
   *Transforming Conditional Density Estimation Into a Single Nonparametric Regression Task*
 
