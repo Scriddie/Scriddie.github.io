@@ -15,7 +15,7 @@ nav_order: 4
   
   *The Case for Time in Causal DAGs*
 
-- 25/09/2025 [Probability and Statistics Seminar, (LMO)](https://www.imo.universite-paris-saclay.fr/en/events/7729)
+- 25/09/2025 [Séminaire Probabilités et Statistiques du LMO](https://www.imo.universite-paris-saclay.fr/en/events/7729)
   
   *Transforming Conditional Density Estimation Into a Single Nonparametric Regression Task*
 
@@ -23,7 +23,7 @@ nav_order: 4
 
   *The Case for Time in Causal DAGs*
 
-- 28/10/2024 [Congress of Young Researchers in Applied Mathematics](https://cjc-ma2024.sciencesconf.org/)
+- 28/10/2024 [Congress of Young Researchers in Applied Mathematics (CJC-MA24)](https://cjc-ma2024.sciencesconf.org/)
 
   *Nonparametric Regression for Conditional Density Estimation*
 
@@ -35,7 +35,7 @@ nav_order: 4
 
   *All Parameters Matter When Simulating Data for Causal Discovery*
 
-- 15/11/2023 [https://netbio.mathnum.inrae.fr/node/5](https://netbio.mathnum.inrae.fr/node/5)
+- 15/11/2023 [Journées NETBIO](https://netbio.mathnum.inrae.fr/node/5)
 
   *An Introduction to Structural Causal Models* [[slides]](https://netbio.mathnum.inrae.fr/sites/netbio/files/inline-documents/2023/1_presentation_Alexander.pdf)
 
