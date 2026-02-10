@@ -7,7 +7,7 @@ nav_order: 4
 ---
 
 
-- 04/02/2026 [Séminaire Modélisation Aléatoire du vivant (LPSM)](https://www.lpsm.paris/seminaires/seminairemav/index)
+- 04/02/2026 [Stochastics and Biology seminar (LPSM)](https://www.lpsm.paris/en/seminaires/seminairemav/index)
 
   *The Promise and Pitfalls of Structural Causal Models*
 
@@ -42,3 +42,11 @@ nav_order: 4
 - 20/04/2023 [When Causal Inference Meets Statistical Analysis](https://quarter-on-causality.github.io/analysis/)
 
   *Simple Sorting Criteria Help Find the Causal Order in Additive Noise Models* [[slides]](https://quarter-on-causality.github.io/analysis/slides/Reisach_RSortability.pdf)
+
+- 02/12/2022 [Doctoral Seminar (MAP5)](https://map5.mi.parisdescartes.fr/events/alexander-reisach/)
+
+  *Parameter Choices Matter in Structural Causal Models*
+
+- 24/08/2022 [Causality Discussion Group](https://www.matej-zecevic.de/cdg/)
+
+  *Beware of the Simulated DAG! Causal Discovery Benchmarks May Be Easy To Game*
