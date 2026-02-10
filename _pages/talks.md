@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /talks/
-title: talks
+title: Talks
 nav: true
 nav_order: 4
 ---
@@ -10,6 +10,10 @@ nav_order: 4
 - 04/02/2026 [Séminaire Modélisation Aléatoire du vivant (LPSM)](https://www.lpsm.paris/seminaires/seminairemav/index)
 
   *The Promise and Pitfalls of Structural Causal Models*
+
+- 24/11/2025 [Rencontres statistiques du CEREMADE](https://www.ceremade.dauphine.fr/fr/actualites/detail-de-lactualite/article/rencontres-statistiques-du-ceremade-alexander-reisach-lundi-24-novembre-2025.html)
+  
+  *The Case for Time in Causal DAGs*
 
 - 25/09/2025 [Probability and Statistics Seminar, (LMO)](https://www.imo.universite-paris-saclay.fr/en/events/7729)
   
