@@ -23,6 +23,10 @@ nav_order: 4
 
   *The Case for Time in Causal DAGs*
 
+- 15/11/2024 [Causal Club @UniPisa](https://causalclub.di.unipi.it/)
+
+  *Sortability in Additive Noise Models*
+
 - 28/10/2024 [Congress of Young Researchers in Applied Mathematics (CJC-MA24)](https://cjc-ma2024.sciencesconf.org/)
 
   *Nonparametric Regression for Conditional Density Estimation*
