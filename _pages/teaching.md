@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching
 description: #Materials for courses you taught. Replace this text with your description.
 nav: true
 nav_order: 4
@@ -24,11 +24,11 @@ Chargé de TD
 ### [Machine Learning](https://courserepository.maastrichtuniversity.nl/p/module/EN/9501/KEN2240)
 Teaching assistant
 - *department:* [DACS](https://www.maastrichtuniversity.nl/research/department-advanced-computing-sciences)
-- *program:* cross-major
+- *program:* B.Sc. Data Science and Artificial Intelligence (year 2)
 - *duration* ~30h
 
-#### Calculus I
+#### [Calculus I](https://courserepository.maastrichtuniversity.nl/p/module/EN/9501/KEN1440)
 Teaching assistant
-- *department:* [UCM](https://www.maastrichtuniversity.nl/education/bachelor/programmes/university-college-maastricht)
-- *program:* cross-major
+- *department:* [DACS](https://www.maastrichtuniversity.nl/research/department-advanced-computing-sciences)
+- *program:* cross-major (year 1)
 - *duration* ~30h
