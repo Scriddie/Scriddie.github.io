@@ -25,3 +25,10 @@ I am also interested in applications, for example in economics and systems biolo
 If you are interested in collaborating, please feel free to reach out to me.
 
 <!-- Link to your social media connections, too. This theme is set up to use [Font Awesome icons](http://fortawesome.github.io/Font-Awesome/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
+
+
+#### News
+
+- *15-17/04/2026* I will be attending [EuroCIM 2026](https://eurocim.org/oxford-2026/) in Oxford. Feel free to reach out if you're going as well.
+- *01/04/2026.* Excited to give a talk on [The Case for Time in Causal DAGs](https://arxiv.org/abs/2501.19311) at [StatLearn](https://statlearn.sciencesconf.org/) in Grenoble.
+- *19/03/2026* Thrilled to give a talk at the [DATA Seminar (LJK)](https://www-ljk.imag.fr/spip.php?article35&id=699ec6d7867fb127198c563d&type=SEMINAIRE).
