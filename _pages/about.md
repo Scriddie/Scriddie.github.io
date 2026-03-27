@@ -31,5 +31,5 @@ If you are interested in collaborating, please feel free to reach out to me.
 
 - **15/04/2026.** I will be attending [EuroCIM 2026](https://eurocim.org/oxford-2026/) in Oxford. Feel free to reach out if you're going as well.
 - **01/04/2026.** Excited to give a talk on time in causal DAGs at [StatLearn](https://statlearn.sciencesconf.org/) in Grenoble.
-- **20/03/2026** [The Case for Time in Causal DAGs](https://arxiv.org/abs/2501.19311) has been accepted at **Philosophy of Science**. The accepted version will be to HAL and arXiv soon - stay tuned!
+- **20/03/2026** [The Case for Time in Causal DAGs](https://arxiv.org/abs/2501.19311) has been accepted at *Philosophy of Science*. The accepted version will be coming to HAL and arXiv soon - stay tuned!
 - **19/03/2026.** Thrilled to give a talk at the [DATA Seminar (LJK)](https://www-ljk.imag.fr/spip.php?article35&id=699ec6d7867fb127198c563d&type=SEMINAIRE).
