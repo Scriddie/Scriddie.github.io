@@ -7,6 +7,10 @@ nav_order: 5
 ---
 
 
+- 19/03/2026 [DATA Seminar (LJK)](https://www-ljk.imag.fr/spip.php?article35&id=699ec6d7867fb127198c563d&type=SEMINAIRE)
+
+  *The Case for Time in Causal DAGs*
+
 - 04/02/2026 [Stochastics and Biology seminar (LPSM)](https://www.lpsm.paris/en/seminaires/seminairemav/index)
 
   *The Promise and Pitfalls of Structural Causal Models*
