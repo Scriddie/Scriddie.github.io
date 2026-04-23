@@ -20,7 +20,7 @@ In 2025, I completed my PhD in applied mathematics at the <a href="https://map5.
 During my PhD, I have also collaborated closely with [Sebastian Weichwald](https://sweichwald.de/) at the [Copenhagen Causality Laboratory](https://www.math.ku.dk/english/research/spt/cocala/) of the University of Copenhagen.
 
 My main research interests are causal inference and statistical learning theory. My goal is to develop algorithms with a rigorous theoretical foundation based on realistic assumptions.
-I am also interested in applications, primarily in medicine and economics. 
+I am also interested in applications, primarily in economics and medicine. 
 
 If you are interested in collaborating, please feel free to reach out to me.
 
