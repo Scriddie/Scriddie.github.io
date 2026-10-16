@@ -7,6 +7,14 @@ nav_order: 5
 ---
 
 
+- 15/10/2026 [ANR PERSNET kick-off meeting](https://www.pepr-ia.fr/projet/persnet-2/)
+
+  *A Topological Sorting Criterion for Random Causal DAGs*
+
+- 07/09/2026 [Machine Learning in Nonstandard Settings (MLNS)](https://non-stdt-ml.sciencesconf.org/)
+
+  *Transforming Conditional Density Estimation Into a Single Nonparametric Regression Task*
+
 - 19/03/2026 [DATA Seminar (LJK)](https://www-ljk.imag.fr/spip.php?article35&id=699ec6d7867fb127198c563d&type=SEMINAIRE)
 
   *The Case for Time in Causal DAGs*
