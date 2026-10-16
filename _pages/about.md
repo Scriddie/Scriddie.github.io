@@ -29,8 +29,14 @@ If you are interested in collaborating, please feel free to reach out to me.
 
 #### News and upcoming events
 
+- **14/04/2027** I will be attending [EuroCIM2027](https://eurocim.org/paris-2027/) in Paris as member of the local organizing committee. See you there!
+- **08/12/2026** I will attending [NeurIPS Paris](https://neurips-europe.cc/) and the [ELLIS Unconference](https://ellis-unconference.github.io/).
+- **15/10/2026** I presented at the [ANR PERSNET](https://www.pepr-ia.fr/projet/persnet-2/) kick-off meeting, thank you for the invitation.
+- **24/09/2026** Very happy to learn that [A Topological Sorting Criterion for Random Causal DAGs](https://arxiv.org/abs/2605.06288) has been accepted at NeurIPS 2026!
 - **07/09/2026** Honored to be speaking at [MLNS](https://non-stdt-ml.sciencesconf.org/).
-- **07/05/2026** Our new paper presents [a topological sorting criterion for random causal DAGs](https://arxiv.org/abs/2605.06288), check it out!
+
+
+#### News archive
 - **27/04/2026** Had the pleasure of presenting at the [MaIAGE](https://maiage.inrae.fr/) seminar.
 - **15/04/2026** Had a great time at [EuroCIM 2026](https://eurocim.org/oxford-2026/); stay tuned for next year's edition is Paris!
 - **01/04/2026** Gave a talk on time in causal DAGs at [StatLearn](https://statlearn.sciencesconf.org/) in Grenoble, many thanks for the invitation.
