@@ -712,3 +712,11 @@ progress {
      display: block;
      height: inherit;
  }
+
+// Collapsible news archive on the about page
+
+details.news-archive > summary {
+    cursor: pointer;
+    color: var(--global-theme-color);
+    margin-bottom: 0.5rem;
+}
