@@ -15,11 +15,11 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am a PostDoc at the <a href="https://www.imo.universite-paris-saclay.fr/fr/">Laboratoire de Mathématiques d'Orsay<a>, where I am working with <a href="https://www.imo.universite-paris-saclay.fr/~gilles.blanchard/">Gilles Blanchard<a>.
-In 2025, I completed my PhD in applied mathematics at the <a href="https://map5.mi.parisdescartes.fr/">MAP5<a> laboratory of Université Paris Cité under the supervision of [Antoine Chambaz](https://helios2.mi.parisdescartes.fr/~chambaz/).
-During my PhD, I have also collaborated closely with [Sebastian Weichwald](https://sweichwald.de/) at the [Copenhagen Causality Laboratory](https://www.math.ku.dk/english/research/spt/cocala/) of the University of Copenhagen.
+I am a research scientist at <a href="https://priorlabs.ai/">Prior Labs<a>.
+Previously, I was a PostDoc at the <a href="https://www.imo.universite-paris-saclay.fr/fr/">Laboratoire de Mathématiques d'Orsay<a> with <a href="https://www.imo.universite-paris-saclay.fr/~gilles.blanchard/">Gilles Blanchard<a>.
+I completed my PhD in applied mathematics at the <a href="https://map5.mi.parisdescartes.fr/">MAP5<a> laboratory of Université Paris Cité under the supervision of [Antoine Chambaz](https://helios2.mi.parisdescartes.fr/~chambaz/), and was a visiting student with [Sebastian Weichwald](https://sweichwald.de/) at the [Copenhagen Causality Laboratory](https://www.math.ku.dk/english/research/spt/cocala/) of the University of Copenhagen.
 
-My main research interests are causal inference and statistical learning theory. My goal is to develop algorithms with a rigorous theoretical foundation based on realistic assumptions.
+My main research interests are causal inference and statistical learning. My goal is to develop algorithms with a rigorous theoretical foundation based on realistic assumptions.
 I am also interested in applications, primarily in economics and medicine. 
 
 If you are interested in collaborating, please feel free to reach out to me.
