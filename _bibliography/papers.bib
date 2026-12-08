@@ -1,17 +1,19 @@
 ---
 ---
 
-@misc{reisach2026topological,
+@inproceedings{reisach2026topological,
     title={A Topological Sorting Criterion for Random Causal Directed Acyclic Graphs},
-    author={Reisach, Alexander G and Chambaz, Antoine and Blanchard, Gilles and Weichwald, Sebastian},
+    author={Reisach, Alexander G. and Chambaz, Antoine and Blanchard, Gilles and Weichwald, Sebastian},
     abbr={topo},
     selected={true},
     bibtex_show={true},
+    booktitle={Advances in Neural Information Processing Systems},
+    volume={39},
     year={2026},
     doi={10.48550/arXiv.2605.06288},
     arxiv={2605.06288},
-    pdf={TopologicalSorting.pdf},
-    abstract={Random directed acyclic graphs (DAGs) based on imposing an order on Erdős-Rényi and scale free random graphs are widely used for evaluating causal discovery algorithms. We show that in such DAGs, the set of nodes reachable via open paths, termed relatives, increases monotonically along the causal order. We assess the prevalence of this pattern numerically, and demonstrate that it can be exploited for causal order recovery via sorting by the estimated number of relatives. We note that many simulations in the literature feature settings where this yields an excellent proxy for the causal order, and show that a strict increase of relatives along the causal order leads to a singular Markov equivalence class. We propose sampling time-series DAGs as a possible alternative and discuss implications for causal discovery algorithms and their evaluation on synthetic data.}
+    pdf={TopoSortCausalDisco.pdf},
+    abstract={Random directed acyclic graphs (DAGs) based on imposing a vertex order on Erdős–Rényi or scale-free graphs are widely used to generate synthetic data from causal models, in particular for evaluating causal discovery algorithms. We show that the set of nodes reachable via open paths, termed relatives, never decreases along the causal order in all DAGs. We find that it tends to increase strictly for DAGs with certain density parameters, and demonstrate that this pattern can be exploited for causal discovery via sorting by the estimated number of relatives. We note that many simulations in the literature are focused on a narrow range of parameter settings where sorting by relatives yields an excellent proxy for the causal order, and show that a strict increase of relatives leads to a singleton Markov equivalence class. We propose sampling time-series DAGs as a possible alternative and discuss implications for causal discovery and synthetic data generation. Implementations of our algorithms can be found at https://causaldisco.github.io/CausalDisco/.}
 }
 
 @misc{blanchard2025phase,
@@ -31,7 +33,7 @@
 @misc{reisach2026condensite,
     title={Transforming Conditional Density Estimation Into a Single Nonparametric Regression Task}, 
     author={Alexander G. Reisach and Olivier Collier and Alex Luedtke and Antoine Chambaz},
-    year={2026},
+    year={2025},
     doi={10.48550/arXiv.2511.18530},
     arxiv={2511.18530},
     abbr={condensité},
@@ -42,11 +44,11 @@
     abstract={We propose a way of transforming the problem of conditional density estimation into a single nonparametric regression task via the introduction of auxiliary samples. This allows leveraging regression methods that work well in high dimensions, such as neural networks and decision trees. Our main theoretical result characterizes and establishes the convergence of our estimator to the true conditional density in the data limit. We develop condensité, a method that implements this approach. We demonstrate the benefit of the auxiliary samples on synthetic data and showcase that condensité can achieve good out-of-the-box results. We evaluate our method on a large population survey dataset and on a satellite imaging dataset. In both cases, we find that condensité matches or outperforms the state of the art and yields conditional densities in line with established findings in the literature on each dataset. Our contribution opens up new possibilities for regression-based conditional density estimation and the empirical results indicate strong promise for applied research.}
 }
 
-@article{reisach2025time,
+@article{reisach2026time,
     title={The Case for Time in Causal DAGs}, 
     author={Alexander G. Reisach and Alberto Suárez and Sebastian Weichwald and Antoine Chambaz},
     journal = {Philosophy of Science},
-    year={2025},
+    year={2026},
     doi={10.48550/arXiv.2501.19311},
     arxiv={2501.19311}, 
     abbr={TIME},
@@ -90,7 +92,7 @@
     selected={true},
     bibtex_show={true},
     pdf={spillR.pdf},
-    abstract={Channel interference in mass cytometry can cause spillover and may result in miscounting of protein markers. @catalyst introduce an experimental and computational procedure to estimate and compensate for spillover implemented in their R package `CATALYST`. They assume spillover can be described by a spillover matrix that encodes the ratio between unstained and stained channels. They estimate the spillover matrix from experiments with beads. We propose to skip the matrix estimation step and work directly with the full bead distributions. We develop a nonparametric finite mixture model, and use the mixture components to estimate the probability of spillover. Spillover correction is often a pre-processing step followed by downstream analyses, choosing a flexible model reduces the chance of introducing biases that can propagaate downstream. We implement our method in an R package `spillR` using expectation-maximization to fit the mixture model. We test our method on synthetic and real data from `CATALYST`. We find that our method compensates low counts accurately, does not introduce negative counts, avoids overcompensating high counts, and preserves correlations between markers that may be biologically meaningful.}
+    abstract={Channel interference in mass cytometry can cause spillover and may result in miscounting of protein markers. catalyst introduce an experimental and computational procedure to estimate and compensate for spillover implemented in their R package `CATALYST`. They assume spillover can be described by a spillover matrix that encodes the ratio between unstained and stained channels. They estimate the spillover matrix from experiments with beads. We propose to skip the matrix estimation step and work directly with the full bead distributions. We develop a nonparametric finite mixture model, and use the mixture components to estimate the probability of spillover. Spillover correction is often a pre-processing step followed by downstream analyses, choosing a flexible model reduces the chance of introducing biases that can propagate downstream. We implement our method in an R package `spillR` using expectation-maximization to fit the mixture model. We test our method on synthetic and real data from `CATALYST`. We find that our method compensates low counts accurately, does not introduce negative counts, avoids overcompensating high counts, and preserves correlations between markers that may be biologically meaningful.}
 }
 
 @inproceedings{reisach2021beware,

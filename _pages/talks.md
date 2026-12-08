@@ -9,7 +9,7 @@ nav_order: 5
 
 - 15/10/2026 [ANR PERSNET kick-off meeting](https://www.pepr-ia.fr/projet/persnet-2/)
 
-  *A Topological Sorting Criterion for Random Causal DAGs*
+  *A Topological Sorting Criterion for Random Causal Directed Acyclic Graphs*
 
 - 07/09/2026 [Machine Learning in Nonstandard Settings (MLNS)](https://non-stdt-ml.sciencesconf.org/)
 
